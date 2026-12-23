@@ -210,3 +210,6 @@ a.card:hover h2{color:var(--acc-d)}
 .pin{text-decoration:none}
 footer .fnav{margin:0 0 8px}footer .fnav a{color:var(--muted);text-underline-offset:3px}
 main{display:block}
+.bloglist{display:block}
+.feat h3{max-width:28ch}
+.crumbs+.bframe{margin-top:44px}
