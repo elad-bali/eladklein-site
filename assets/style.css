@@ -83,6 +83,8 @@ nav.open .navlinks{display:flex}
 .navlinks a:first-child{border-top:0}
 }
 @media (prefers-reduced-motion:reduce){.burger span{transition:none}}
+.svcp h4{font:600 1.15rem Heebo,Arial,sans-serif;margin:30px 0 10px}
+.vnote{border-inline-start:3px solid var(--acc);background:var(--wash);padding:14px 18px;margin:1.4em 0;border-radius:0 var(--r) var(--r) 0}
 [hidden]{display:none!important}
 /* ===== Navigation ===== */
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:21}
@@ -107,6 +109,7 @@ nav a:hover{color:var(--acc-d)}
 .hero h1{display:inline-block;background:var(--ink);color:var(--paper);font-weight:800;font-size:clamp(2.6rem,8vw,5.4rem);padding:.08em .3em .14em}
 .role{position:relative;display:inline-block;margin-top:52px;background:var(--acc);color:var(--on-acc);font:700 clamp(.9rem,4vw,1.5rem)/1.35 Heebo,Arial,sans-serif;padding:12px clamp(14px,3vw,22px);white-space:nowrap;transform:rotate(-2.5deg)}
 .role .volc{position:absolute;left:14px;bottom:calc(100% + 2px);width:68px;height:auto;display:block}
+.volc{position:absolute;left:14px;bottom:calc(100% + 2px);width:68px;height:auto;display:block}
 .hero-photo{justify-self:center;width:100%;max-width:380px}
 .hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}}
@@ -183,6 +186,12 @@ nav a:hover{color:var(--acc-d)}
 .contact .mail{margin:32px auto 0;font-size:1rem}.mail b{user-select:all}
 .mail button{font:inherit;font-size:.9rem;border:1px solid currentColor;background:none;color:inherit;border-radius:var(--r);padding:2px 12px;cursor:pointer;margin-inline-start:8px}
 footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.92rem}
+.flinks{display:flex;justify-content:center;align-items:center;gap:18px;margin:0 auto 14px}
+footer .org{display:flex;justify-content:center;align-items:center;width:44px;height:44px}
+footer .org img{display:block;height:30px;width:auto}
+footer .ig svg{display:block;width:34px;height:34px}
+footer .ig{display:flex;justify-content:center;margin:0;width:44px;height:44px;align-items:center;color:var(--ink);transition:color .2s}
+footer .ig:hover{color:var(--acc-d)}
 /* ===== Responsive & motion ===== */
 @media (max-width:800px){.hero-grid,.about{grid-template-columns:1fr}.services{grid-template-columns:1fr}.about img{max-width:340px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-text,.hero-photo{animation:none}.lin,.ltile,.btn,.card.svc{transition:none}}
@@ -197,6 +206,8 @@ h1{font-family:Heebo,Arial,sans-serif;line-height:1.15;margin:0}
 section>.wrap>h1:not(.svch){font-weight:700;font-size:clamp(2rem,4.6vw,3rem);margin-bottom:clamp(28px,4vw,48px)}
 .bframe>h1{position:absolute;top:0;inset-inline-start:clamp(20px,4vw,48px);transform:translateY(-55%);background:var(--paper);padding:0 16px;margin:0;font-weight:700;font-size:clamp(2rem,4.6vw,3rem)}
 .about h1{font-weight:700;font-size:clamp(2rem,4.6vw,3rem);margin-bottom:16px}
+.svcp h2{font:600 1.5rem/1.25 Heebo,Arial,sans-serif;margin:44px 0 12px}
+.art h2{font:700 1.65rem/1.2 Heebo,Arial,sans-serif;margin:2.2em 0 .6em}
 h2.small{font-size:1.3rem;margin:40px 0 12px}
 .card.svc h2{font:600 1.3rem Heebo,Arial,sans-serif;margin:0 0 8px}
 a.card{display:block;text-decoration:none;color:inherit}
@@ -216,3 +227,4 @@ main{display:block}
 .crumbs{position:relative;z-index:1}
 .bframe>h1{z-index:0}
 #aboutme{padding-top:24px}
+.svcp h3.sub{font:600 1.15rem Heebo,Arial,sans-serif;margin:30px 0 10px}
