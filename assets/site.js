@@ -18,7 +18,7 @@ if(im&&data){
  var open=function(r,p){var x=ISL.find(function(q){return q.r===r});if(!x)return;
   document.getElementById("imt").textContent=x.n;document.getElementById("imd").textContent=x.d;
   var i=document.getElementById("iimg");if(x.img){i.src=x.img;i.alt=x.alt||"";i.hidden=false}else{i.hidden=true}
-  document.getElementById("ihref").href=x.href;last=p;im.hidden=false;document.body.style.overflow="hidden";im.querySelector(".iclose").focus()};
+  const hl=document.getElementById("ihref");hl.href=x.href;hl.textContent="עוד על "+x.n+" ←";last=p;im.hidden=false;document.body.style.overflow="hidden";im.querySelector(".iclose").focus()};
  var close=function(){im.hidden=true;document.body.style.overflow="";if(last)last.focus()};
  im.addEventListener("click",function(e){if(e.target===im||e.target.closest(".iclose"))close()});
  addEventListener("keydown",function(e){if(e.key==="Escape"&&!im.hidden)close()});
