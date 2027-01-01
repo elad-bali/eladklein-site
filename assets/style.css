@@ -41,7 +41,7 @@ section{padding:var(--sec) 0}
 .meta{color:var(--muted);font-size:.95rem}
 .more{margin-top:10px;background:var(--ink);color:var(--paper);padding:11px 24px;border-radius:var(--r);font:700 1rem Rubik,Heebo,Arial,sans-serif;transition:background .2s,color .2s}
 .feat:hover .more{background:var(--acc-d);color:var(--on-acc)}
-.older{margin-top:36px}.row[hidden]{display:none}.allp{margin:28px 0 0;text-align:center}
+.older{margin-top:36px}.row.hasimg{grid-template-columns:88px 10em 1fr auto;align-items:center}.row .rt{width:88px;height:66px;object-fit:cover;border-radius:3px;display:block}@media (max-width:600px){.row.hasimg{grid-template-columns:72px 1fr auto}.row.hasimg time{display:none}.row .rt{width:72px;height:54px}}.row[hidden]{display:none}.allp{margin:28px 0 0;text-align:center}
 .row{display:grid;grid-template-columns:10em 1fr auto;gap:24px;align-items:baseline;text-decoration:none;padding:20px 0;border-top:1px solid var(--line)}
 .row:last-child{border-bottom:1px solid var(--line)}
 .row time{color:var(--muted);font-size:.95rem}.row h3{font-size:1.3rem;transition:color .2s}
@@ -275,6 +275,7 @@ nav a:hover{color:var(--ink)}
 .card.svc p{margin-bottom:22px}
 .card.svc:hover .cbtn{background:var(--acc-d)}
 
+.row.hasimg{grid-template-columns:88px 10em 1fr auto;align-items:center}.row .rt{width:88px;height:66px;object-fit:cover;border-radius:3px;display:block}@media (max-width:600px){.row.hasimg{grid-template-columns:72px 1fr auto}.row.hasimg time{display:none}.row .rt{width:72px;height:54px}}
 /* ===== multi-page additions ===== */
 .skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--ink);color:var(--paper);padding:10px 16px;z-index:50}
 .skip:focus{inset-inline-start:8px;top:8px}
